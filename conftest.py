@@ -1,0 +1,53 @@
+import pytest
+from selenium import webdriver
+from pages.login_pages import loginPage
+from selenium.webdriver.chrome.options import Options
+
+from datetime import datetime
+import time
+
+import pathlib
+
+target = pathlib.Path("reports/screens")
+target.mkdir(parents=True, exist_ok=True)
+
+@pytest.fixture
+def driver():
+    options = Options()
+    options.add_argument("--incognito")
+    
+    driver = webdriver.Chrome(options=options)
+    yield driver
+    
+    
+@pytest.fixture
+def login_in_driver(driver):
+    page = loginPage(driver)
+    page.abrir_pagina()
+    yield driver
+    driver.quit()
+
+@pytest.fixture
+def url_pagina():
+    return "https://www.saucedemo.com/"
+
+@pytest.fixture
+def url_base():
+    return "https://reqres.in/api/users"
+
+@pytest.fixture
+def header_request():
+    return {"x-api-key": "reqres_b5013f8de36c487f8f3396da0663e740"}
+
+@pytest.hookimpl(hookwrapper=True)
+def pytest_runtest_makereport(item, call):
+    outcome = yield
+    
+    report = outcome.get_result() #hook para capturar fallas y tomar screenshot
+    if report.when in ("setup", "call") and report.failed:
+        driver = item.funcargs.get("driver", None)
+        if driver:
+            timestamp_comun = datetime.now().strftime("%Y%m%d_%H%M%S")
+            timestamp_unix = int(time.time())
+            file_name = target / f"{report.when}_{item.name}.{timestamp_comun}.png"
+            driver.save_screenshot(str(file_name))

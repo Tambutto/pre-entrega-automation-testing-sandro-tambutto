@@ -1,0 +1,20 @@
+H:06:58 INFO TalentoTech Iniciando test de login con usuario: standard_user y password: secret_sauce
+H:07:24 INFO TalentoTech Iniciando test de login con usuario: admin y password: 1234
+H:09:51 INFO TalentoTech Iniciando test de login con usuario: standard_user y password: secret_sauce
+H:10:16 INFO TalentoTech Iniciando test de login con usuario: admin y password: 1234
+H:13:23 INFO TalentoTech Iniciando test de login con usuario: standard_user y password: secret_sauce
+H:13:48 INFO TalentoTech Iniciando test de login con usuario: admin y password: 1234
+2025-12-02 H:40:32 INFO TalentoTech Iniciando test de login con usuario: standard_user y password: secret_sauce
+2025-12-02 H:40:58 INFO TalentoTech Iniciando test de login con usuario: admin y password: 1234
+2025-12-02 H:02:52 INFO TalentoTech Iniciando test de login con usuario: standard_user y password: secret_sauce
+2025-12-02 H:03:14 INFO TalentoTech Iniciando test de login con usuario: admin y password: 1234
+2025-12-02 H:23:09 INFO TalentoTech Iniciando test para obtener usuario con ID 2
+2025-12-02 H:23:11 INFO TalentoTech status code recibido: 200
+2025-12-02 H:23:11 INFO TalentoTech Validando que el ID del usuario es 2  
+2025-12-05 H:59:17 INFO TalentoTech Iniciando test de login con usuario: standard_user y password: secret_sauce
+2025-12-05 H:59:39 INFO TalentoTech Iniciando test de login con usuario: admin y password: 1234
+2025-12-05 H:20:36 INFO TalentoTech Iniciando test de login con usuario: standard_user y password: secret_sauce
+2025-12-05 H:20:58 INFO TalentoTech Iniciando test de login con usuario: admin y password: 1234
+2025-12-05 H:22:50 INFO TalentoTech Iniciando test para obtener usuario con ID 2
+2025-12-05 H:22:52 INFO TalentoTech status code recibido: 200
+2025-12-05 H:22:52 INFO TalentoTech Validando que el ID del usuario es 2  
